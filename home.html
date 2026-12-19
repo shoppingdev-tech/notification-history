@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Notification History</title>
+<meta name="description" content="Notification History is an Android app that saves the notifications on your phone, so you can read them later.">
+<style>
+  :root {
+    --bg: #ffffff;
+    --text: #1d1d1f;
+    --muted: #5f6368;
+    --border: #e3e3e6;
+    --surface: #f6f7f9;
+    --accent: #1a73e8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121214;
+      --text: #ececee;
+      --muted: #a0a3a8;
+      --border: #2c2c31;
+      --surface: #1c1c20;
+      --accent: #8ab4f8;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 16px 64px; }
+  .icon { width: 80px; height: 80px; border-radius: 18px; display: block; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 20px 0 8px; }
+  h2 { font-size: 1.3rem; margin: 40px 0 8px; }
+  p, ul { margin: 8px 0; }
+  ul { padding-left: 22px; }
+  li { margin: 4px 0; }
+  a { color: var(--accent); }
+  .lead { font-size: 1.15rem; color: var(--muted); }
+  .store { display: inline-block; margin-top: 12px; padding: 12px 20px; border-radius: 10px; background: var(--accent); color: var(--bg); font-weight: 600; text-decoration: none; }
+  footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<main>
+
+<img class="icon" src="data:image/png;base64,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" alt="">
+<h1>Notification History</h1>
+<p class="lead">An Android app that saves the notifications on your phone, so you can read them later, even the ones you swiped away.</p>
+<a class="store" href="https://play.google.com/store/apps/details?id=com.notification.history">Get it on Google Play</a>
+
+<h2>What the app does</h2>
+<ul>
+  <li>Saves the notifications that arrive on your phone, with the app, title, text and time.</li>
+  <li>Lets you search them, filter them by app or date, and mark favorites.</li>
+  <li>Exports them to PDF or Excel when you ask for it.</li>
+  <li>Shows them on your home screen with widgets.</li>
+  <li>Backs them up to your own Google Drive, if you turn this on.</li>
+</ul>
+
+<h2>Why the app asks for Google Drive</h2>
+<p>Only if you turn on the backup, the app asks for access to its own hidden folder in your Google Drive. It saves your notification history there and brings it back when you get a new phone. The app cannot see your other files, and the backup does not pass through our server. You can delete the backup in the app at any time.</p>
+
+<h2>Privacy and contact</h2>
+<p>The <a href="https://shoppingdev-tech.github.io/notification-history/">Privacy Policy</a> explains what the app saves, where it is kept and how to delete it. Questions? Email <a href="mailto:schneider310399@gmail.com">schneider310399@gmail.com</a>.</p>
+
+<footer>© 2026 Notification History</footer>
+
+</main>
+</body>
+</html>
